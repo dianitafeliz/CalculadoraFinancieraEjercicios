@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.layout {
+  display: flex;
+}
+
+header {
+  background-color: rgb(105, 154, 244);
+  padding: 20px;
+  display: flex;
+  height: 25%;
+  width: 100%;
+  align-items: center; 
+  justify-content: flex-start;
+  /*position: fixed;*/
+
+}
+
+header img {
+  width: 25%;
+  height: auto;
+}
+
+.sidebar {
+  width: 200px;
+  height: auto;
+  background-color: #9cc5ee;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  font-size: 22px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 15px;
+}
+
+.sidebar a:hover {
+  color: #1408f0;
+}
+
+.contenido {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.titulo {
+  color: rgb(59, 59, 173);
+  font-size: 250%;
+  text-align: center;
+}
+.subtitulos {
+  color: rgb(0, 0, 6);
+  font-size: 150%;
+  text-align: center;
+}
+
+.nombres {
+  color: rgb(0, 0, 6);
+  font-size: 110%;
+  text-align: center;
+}
+
+.ejercicio1{
+    width: 70%;
+    
+}

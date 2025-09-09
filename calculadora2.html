@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Interes Simple y Compuesto</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="formulario.css" />
+  </head>
+  <body>
+    <header>
+      <img src="images/Logo_de_la_Santo_Tomás.svg.png" alt="" />
+    </header>
+
+    <div class="layout">
+      <div class="sidebar">
+        <h2>Menú</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="introduccion.html">Introducción</a></li>
+          <li><a href="calculadora.html">Calculadora Interes Simple</a></li>
+          <li><a href="calculadora2.html">Calculadora Interes Compuesto</a></li>
+          <li><a href="ejercicios/ejercicios.html">Ejercicios</a></li>
+          <li><a href="conclusiones.html">Conclusiones</a></li>
+        </ul>
+      </div>
+
+      <div class="contenido">
+        <h2 class="titulo">CALCULADORA DE INTERES COMPUESTO</h2>
+        <div class="formularios">
+          <div class="formulario">
+            <p>Para hallar el monto se utiliza la siguiente fórmula:</p>
+            <p><strong>VF = VP (1 + ip )<sup>n</sup></strong></p>
+
+            <input
+              type="number"
+              id="VP"
+              placeholder="Valor Presente (VP)"
+            /><br />
+            <input
+              type="number"
+              step="0.01"
+              id="ip"
+              placeholder="Tasa de Interés (ip)"
+            /><br />
+            <input
+              type="number"
+              id="N"
+              placeholder="Número de Periodos (N)"
+            /><br />
+
+            <button onclick="calcularMontoC()">Calcular Monto (VF)</button>
+
+            <p id="resultado"></p>
+          </div>
+
+          <div class="formulario">
+            <p>Para hallar el capital se utiliza la siguiente formula:</p>
+            <p><strong>VP = VF/ (1 + ip )<sup>n</sup> </strong></p>
+
+            <input
+              type="number"
+              id="VF1"
+              placeholder="Valor Futuro (VF)"
+            /><br />
+            <input
+              type="number"
+              step="0.01"
+              id="ip1"
+              placeholder="Tasa de Interés (ip)"
+            /><br />
+            <input
+              type="number"
+              id="N1"
+              placeholder="Número de Periodos (N)"
+            /><br />
+
+            <button onclick="calcularCapitalC()">Calcular Capital (VP)</button>
+
+            <p id="resultado1"></p>
+          </div>
+
+          <div class="formulario">
+            <p>Para hallar el periodo se utiliza la siguiente formula:</p>
+            <p><strong>N = log(VF/VP)/log (1+ip) </strong></p>
+
+            <input
+              type="number"
+              id="VF2"
+              placeholder="Valor Futuro (VF)"
+            /><br />
+            <input
+              type="number"
+              id="VP2"
+              placeholder="Valor Presente (VP)"
+            /><br />
+            <input
+              type="number"
+              step="0.01"
+              id="ip2"
+              placeholder="Tasa de Interés (ip)"
+            /><br />
+
+            <button onclick="calcularPeriodoC()">Calcular Periodo (N)</button>
+            <p id="resultado2"></p>
+          </div>
+        </div>
+
+
+        <div class="formularios formularios2">
+          <div class="formulario">
+            <p>Para hallar la tasa se utiliza la siguiente formula:</p>
+            <p><strong> ip = <sup>n</sup>√(𝐕𝐅 ⁄ 𝐕𝐏) − 1
+   </strong></p>
+
+            <input
+              type="number"
+              id="VF3"
+              placeholder="Valor Futuro (VF)"
+            /><br />
+            <input
+              type="number"
+              id="VP3"
+              placeholder="Valor Presente (VP)"
+            /><br />
+            <input
+              type="number"
+              step="0.01"
+              id="N3"
+              placeholder="Número de Periodos (N)"
+            /><br />
+
+            <button onclick="calcularTasaC()">Calcular Tasa (ip)</button>
+
+            <p id="resultado3"></p>
+          </div>
+
+          <div class="formulario">
+            <p>Para hallar el Interés se utiliza la siguiente formula:</p>
+            <p><strong>I = VP [(1 + ip )<sup>n</sup> - 1 ]</strong></p>
+
+            <input
+              type="number"
+              id="VP4"
+              placeholder="Valor Presente (VP)"
+            /><br />
+            <input
+              type="number"
+              step="0.01"
+              id="ip4"
+              placeholder="Tasa de Interés (ip)"
+            /><br />
+            <input
+              type="number"
+              id="N4"
+              placeholder="Número de Periodos (N)"
+            /><br />
+
+            <button onclick="calcularInteresC()">Calcular Interes (I)</button>
+
+            <p id="resultado4"></p>
+          </div>
+
+          
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <script src="funciones.js"></script>
+</html>

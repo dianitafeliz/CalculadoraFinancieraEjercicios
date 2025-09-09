@@ -1,0 +1,39 @@
+.enunciado {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.desarrollo img{
+    display: block;
+  margin: 0 auto;
+  width: 45%;
+  
+
+}
+
+.ejercicio2{
+    width: 90%;
+    display: flex;
+  
+}
+.ejercicioa{
+    width: 25%;
+}
+
+
+.ejercicio4 {
+    width: 30%;
+    height: auto;
+}
+a{
+    width: 9,2%;
+    height: 40px;
+    font-size: 10px;
+}
+a.btn {
+  font-size: 14px !important;
+}
+
